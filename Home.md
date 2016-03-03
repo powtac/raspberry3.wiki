@@ -11,7 +11,9 @@
 
 
 # Installation of IDS uEye Driver auf einem Raspberry 3
-https://de.ids-imaging.com/download-ueye-emb-hardfloat.html
+
+* https://de.ids-imaging.com/download-ueye-emb-hardfloat.html
+* https://en.ids-imaging.com/tl_files/downloads/uEye_SDK/readme/uEye_Linux_ReadMe_4.61.txt
 
 _Raspberry 3 ist mit dedizierter FPU, "hard float" oder auch "hf" geschrieben._
 
@@ -39,4 +41,4 @@ libstdc, "libstdc++.so.6"!
 
 In `/usr/local/share/ueye/bin` den CameraManager im Remote Desktop und Terminal aus starten (damit man X Server Funktionalitäten hat): `sudo /usr/local/share/ueye/bin/idscameramanager`.
 
-Mit VLC versuchen die `stsp://[IP]:5000/ueye` oder Port `8554` Verbindung zu bekommen. 
+Mit VLC versuchen die `stsp://[IP]:50000/ueye` oder Port `8554` Verbindung zu bekommen. 
