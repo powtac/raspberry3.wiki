@@ -14,10 +14,14 @@ GlibC
 libstdc, "libstdc++.so.6"!
 `strings ./usr/lib/arm-linux-gnueabihf/libstdc++.so.6 | grep GLIBCXX`
 
-cd /tmp
-sudo wget bit.ly/   ids-download
-sudo /etc/init.d/ueyeusbdrc start
-# download entpacken mit -C / am Ende
-sudo tar xvf ids-download.1 -C /
-cd /usr/local/share/ueye/bin
-sudo ./ueyesdk-setup.sh
+`cd /tmp`
+`sudo wget bit.ly/   ids-download`
+`sudo /etc/init.d/ueyeusbdrc start`
+`# download entpacken mit -C / am Ende`
+`sudo tar xvf ids-download.1 -C /`
+`cd /usr/local/share/ueye/bin`
+`sudo ./ueyesdk-setup.sh`
+
+In `/usr/local/share/ueye/bin` den CameraManager im Remote Desktop und Terminal aus starten (damit man X Server Funktionalitäten hat). 
+
+Mit VLC versuchen die stsp://[IP]:5000/ueye oder Port 8554 Verbindung zu bekommen. 
