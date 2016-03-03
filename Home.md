@@ -5,15 +5,11 @@
 * Installation of XRDP for windows remote desktop connection `sudo apt-get install xrdp`
 
 
-
-
-
-
-
 # Installation of IDS uEye Driver auf einem Raspberry 3
 
 * https://de.ids-imaging.com/download-ueye-emb-hardfloat.html
 * https://en.ids-imaging.com/tl_files/downloads/uEye_SDK/readme/uEye_Linux_ReadMe_4.61.txt
+* https://unix.stackexchange.com/questions/230344/ids-ueye-camera-stream
 
 _Raspberry 3 ist mit dedizierter FPU, "hard float" oder auch "hf" geschrieben._
 
