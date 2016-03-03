@@ -1,26 +1,41 @@
-# Installation of XRDP for windows remote desktop connection
-`sudo apt-get install xrdp`
+# Raspberry Allgemein
 
-# Installation of IDS uEye Driver 
-`cd /`
-`find -name libc.so.6`
+* Simple ISO image writer for windows: https://sourceforge.net/projects/win32diskimager/
+* Bei größeren SD Karten die Root Partition erweitern mit `sudo raspi-config` und Partition erweitern wählen.
+* Installation of XRDP for windows remote desktop connection `sudo apt-get install xrdp`
+
+
+
+
+
+
+
+# Installation of IDS uEye Driver auf einem Raspberry 3
+https://de.ids-imaging.com/download-ueye-emb-hardfloat.html
+
+_Raspberry 3 ist mit dedizierter FPU, "hard float" oder auch "hf" geschrieben._
+
+    cd /
+    find -name libc.so.6
 
 Use location of libc.so.6 here:
-`readelf -A /lib/arm-linux-gnueabihf/libc.so.6 | grep Tag_ABI_VFP_args`
+
+    readelf -A /lib/arm-linux-gnueabihf/libc.so.6 | grep Tag_ABI_VFP_args
 
 GlibC
-`strings /lib/arm-linux-gnueabihf/libc.so.6 | grep GLIBC`
+
+    strings /lib/arm-linux-gnueabihf/libc.so.6 | grep GLIBC
 
 libstdc, "libstdc++.so.6"!
-`strings ./usr/lib/arm-linux-gnueabihf/libstdc++.so.6 | grep GLIBCXX`
+    strings ./usr/lib/arm-linux-gnueabihf/libstdc++.so.6 | grep GLIBCXX
 
-`cd /tmp`
-`sudo wget bit.ly/   ids-download`
-`sudo /etc/init.d/ueyeusbdrc start`
-`# download entpacken mit -C / am Ende`
-`sudo tar xvf ids-download.1 -C /`
-`cd /usr/local/share/ueye/bin`
-`sudo ./ueyesdk-setup.sh`
+    cd /tmp
+    sudo wget bit.ly/   ids-download
+    sudo /etc/init.d/ueyeusbdrc start
+    # download entpacken mit -C / am Ende
+    sudo tar xvf ids-download.1 -C /
+    cd /usr/local/share/ueye/bin
+    sudo ./ueyesdk-setup.sh
 
 In `/usr/local/share/ueye/bin` den CameraManager im Remote Desktop und Terminal aus starten (damit man X Server Funktionalitäten hat). 
 
