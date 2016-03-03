@@ -24,4 +24,4 @@ libstdc, "libstdc++.so.6"!
 
 In `/usr/local/share/ueye/bin` den CameraManager im Remote Desktop und Terminal aus starten (damit man X Server Funktionalitäten hat). 
 
-Mit VLC versuchen die stsp://[IP]:5000/ueye oder Port 8554 Verbindung zu bekommen. 
+Mit VLC versuchen die `stsp://[IP]:5000/ueye` oder Port `8554` Verbindung zu bekommen. 
