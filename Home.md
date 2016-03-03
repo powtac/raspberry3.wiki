@@ -11,6 +11,7 @@
 * https://en.ids-imaging.com/tl_files/downloads/uEye_SDK/readme/uEye_Linux_ReadMe_4.61.txt
 * https://unix.stackexchange.com/questions/230344/ids-ueye-camera-stream
 * https://en.ids-imaging.com/manuals/uEye_SDK/EN/uEye_Manual/index.html says _uEye Cockpit is currently only available for Windows operating systems. For Linux a version with reduced functionality is available named uEye Demo._
+* http://blog.philippklaus.de/2012/12/ids-usb-2-ueye-se-ui-1480se-cmos-camera/
 
 _Raspberry 3 ist mit dedizierter FPU, "hard float" oder auch "hf" geschrieben._
 
